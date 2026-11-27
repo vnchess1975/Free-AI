@@ -1,0 +1,11 @@
+{
+  "engine": "FREE AI Router",
+  "pipeline": [
+    "intent_agent",
+    "math_unit_agent",
+    "text_transform_agent",
+    "response_agent"
+  ],
+  "cache_dir": "_____py_cache______",
+  "native_bridge": "source/fast_scorer.cpp"
+}

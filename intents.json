@@ -1,0 +1,61 @@
+{
+  "model": "laker flash-lite 1.5",
+  "project": "FREE AI",
+  "intents": [
+    {
+      "id": "greeting",
+      "keywords": [
+        "chao",
+        "hi",
+        "hello",
+        "alo",
+        "hey",
+        "yo"
+      ],
+      "response": "Chao",
+      "priority": 1
+    },
+    {
+      "id": "forest_lost",
+      "keywords": [
+        "lac rung",
+        "thu du",
+        "thu hoang",
+        "rung sau"
+      ],
+      "response": "Dung lai ngay, giu binh tinh, khong chay tan loan, tim cho cao/thoang, goi 113/112 khi co tin hieu.",
+      "priority": 10
+    },
+    {
+      "id": "danger_alert",
+      "keywords": [
+        "bat coc",
+        "nguy hiem",
+        "cuu",
+        "de doa"
+      ],
+      "response": "Goi 113 hoac 111 ngay, gui vi tri truc tiep cho nguoi than, ghi nho thong tin quan trong.",
+      "priority": 10
+    },
+    {
+      "id": "who_asked",
+      "keywords": [
+        "ai hoi",
+        "hoi lam gi"
+      ],
+      "response": "Ban hoi chu ai.",
+      "priority": 2
+    },
+    {
+      "id": "tired_mood",
+      "keywords": [
+        "met",
+        "chan",
+        "buon",
+        "stress"
+      ],
+      "response": "Nghi tay vai phut, uong nuoc cho dau oc diu lai roi tinh tiep.",
+      "priority": 3
+    }
+  ]
+}

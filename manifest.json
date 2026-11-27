@@ -1,0 +1,6 @@
+{
+  "name": "FREE AI",
+  "version": "1.5.0",
+  "entry": "hub_connector.py",
+  "cache_folder": "_____py_cache______"
+}
