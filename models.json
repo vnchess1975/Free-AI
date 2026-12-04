@@ -1,0 +1,19 @@
+{
+  "defaultModel": "laker-flash-lite-1.5",
+  "models": [
+    {
+      "id": "laker-flash-lite-1.5",
+      "displayName": "laker flash-lite 1.5",
+      "contextWindow": 32768,
+      "maxOutputTokens": 2048,
+      "temperature": 0.4
+    },
+    {
+      "id": "laker-reasoner-1.5",
+      "displayName": "laker reasoner 1.5",
+      "contextWindow": 65536,
+      "maxOutputTokens": 4096,
+      "temperature": 0.2
+    }
+  ]
+}
