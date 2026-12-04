@@ -1,0 +1,113 @@
+{
+  "entries": [
+    {
+      "id": "greeting",
+      "topic": "chao hoi",
+      "tags": [
+        "chao",
+        "chào",
+        "hi",
+        "hello",
+        "alo",
+        "hey",
+        "yo"
+      ],
+      "facts": [
+        "Chao"
+      ]
+    },
+    {
+      "id": "creator",
+      "topic": "tac gia",
+      "tags": [
+        "ai tao ra",
+        "ai tạo ra",
+        "creator",
+        "who made you",
+        "who created you",
+        "tac gia"
+      ],
+      "facts": [
+        "ardenner"
+      ]
+    },
+    {
+      "id": "forest_survival",
+      "topic": "sinh ton trong rung co thu du",
+      "tags": [
+        "lac rung",
+        "lạc rừng",
+        "thu du",
+        "thú dữ",
+        "thu hoang",
+        "thú hoang",
+        "rung sau",
+        "rừng sâu"
+      ],
+      "facts": [
+        "Dung lai ngay, giu binh tinh va tranh chay tan loan.",
+        "Khong quay lung bo chay khi doi mat thu lon; lui cham va tim vi tri cao hoac thoang neu can.",
+        "Duy tri anh sang, lua hoac tieng on dut khoat vao ban dem.",
+        "Di chuyen theo huong doc xuong hoac khe suoi de de tim duong mon hoac khu dan cu, lien he 113 hoac 112 khi co tin hieu."
+      ]
+    },
+    {
+      "id": "personal_safety",
+      "topic": "tinh huong nguy hiem khac thuong",
+      "tags": [
+        "bat coc",
+        "bắt cóc",
+        "nguy hiem",
+        "nguy hiểm",
+        "cuop",
+        "cướp",
+        "de doa",
+        "đe dọa",
+        "cuu",
+        "cứu"
+      ],
+      "facts": [
+        "Goi ngay 113 (Cong an) hoac 111 (Tong dai bao ve tre em).",
+        "Gui vi tri truc tiep cho nguoi than qua tin nhan hoac ban do.",
+        "Giu binh tinh, ghi nho bien so xe, huong di chuyen va cac moc dia diem xung quanh."
+      ]
+    },
+    {
+      "id": "wellbeing",
+      "topic": "trang thai met moi va cang thang",
+      "tags": [
+        "met",
+        "mệt",
+        "chan",
+        "chán",
+        "buon",
+        "buồn",
+        "stress",
+        "ap luc",
+        "áp lực"
+      ],
+      "facts": [
+        "Tam dung cong viec vai phut, hit tho sau va uong nuoc.",
+        "Chia nho viec con lai thanh tung buoc de giam tai."
+      ]
+    },
+    {
+      "id": "github_sharing",
+      "topic": "chia se ma nguon tren github",
+      "tags": [
+        "github",
+        "repo",
+        "chia se",
+        "chia sẻ",
+        "source",
+        "ma nguon",
+        "mã nguồn"
+      ],
+      "facts": [
+        "Chuan bi cau truc thu muc ro rang va tach biet file cau hinh, du lieu tri thuc va module xu ly.",
+        "Bien dich ma nguon TypeScript bang npm run build truoc khi dong goi hoac ban giao.",
+        "Kiem tra ky khong de lo thong tin nhay cam hoac file tam trong kho luu tru."
+      ]
+    }
+  ]
+}
